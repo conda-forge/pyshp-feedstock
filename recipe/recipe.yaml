@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.2.0"
+  version: "3.2.1"
 
 package:
   name: pyshp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pyshp/pyshp-${{ version }}.tar.gz
-  sha256: 1dfd0c1e4a6fe8afabf891ff2d51d2ed64be957b4b28c8f8456dc54ab3f81990
+  sha256: c6ccbefc944eb2832014c4a95b51d2fc0291c34107eaf25833817b973e53a9ec
 
 build:
   number: 0
